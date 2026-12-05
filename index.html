@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfólio de Elionai Santos De Gaspri — projetos de desenvolvimento web e backend."
+    />
+    <title>Elionai Gaspri | Desenvolvedor em formação</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#inicio"
+        ><span class="brand-mark">G</span> gaspri<span class="accent"
+          >.</span
+        ></a
+      >
+      <nav aria-label="Navegação principal">
+        <a href="#sobre">Sobre</a><a href="#projetos">Projetos</a
+        ><a href="#contato">Contato</a>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" aria-label="Alternar tema">
+        ☼
+      </button>
+    </header>
+
+    <main>
+      <section class="hero section" id="inicio">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="status-dot"></span> DISPONÍVEL PARA OPORTUNIDADES
+          </p>
+          <h1>
+            Transformando ideias<br />em
+            <span class="gradient-text">soluções digitais.</span>
+          </h1>
+          <p class="intro">
+            Olá, sou <strong>Elionai Gaspri</strong>. Estou construindo minha
+            carreira em desenvolvimento de sistemas, com foco em lógica, backend
+            e aplicações web.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projetos"
+              >Conheça meus projetos <span>↘</span></a
+            >
+            <a
+              class="button secondary"
+              href="https://github.com/Gaspri"
+              target="_blank"
+              rel="noreferrer"
+              >Meu GitHub ↗</a
+            >
+          </div>
+        </div>
+        <div class="hero-art" aria-label="Elemento gráfico decorativo">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="code-card">
+            <div class="code-top"><i></i><i></i><i></i><span>dev.js</span></div>
+            <pre><span class="code-purple">const</span> developer = {
+  name: <span class="code-green">"Elionai"</span>,
+  focus: <span class="code-green">"Backend"</span>,
+  learning: [
+    <span class="code-green">"PHP"</span>,
+    <span class="code-green">"MySQL"</span>,
+    <span class="code-green">"JavaScript"</span>
+  ],
+  <span class="code-blue">keepBuilding</span>: <span class="code-purple">true</span>
+};</pre>
+          </div>
+          <div class="floating-chip chip-a">⌘ Lógica</div>
+          <div class="floating-chip chip-b">✳ Desenvolvimento</div>
+        </div>
+      </section>
+
+      <section class="section about" id="sobre">
+        <div class="section-heading">
+          <p class="eyebrow">01 / SOBRE MIM</p>
+          <h2>Aprendizado na prática.</h2>
+        </div>
+        <div class="about-content">
+          <p>
+            Minha trajetória combina experiência profissional na indústria com
+            uma nova etapa dedicada à tecnologia. Atualmente estudo
+            Desenvolvimento de Sistemas e busco evoluir por meio de projetos
+            próprios, prática constante e resolução de problemas reais.
+          </p>
+          <div class="skills">
+            <span>PHP</span><span>MySQL</span><span>JavaScript</span
+            ><span>HTML</span><span>CSS</span><span>Git & GitHub</span
+            ><span>PDO</span><span>API REST</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section projects" id="projetos">
+        <div class="section-heading">
+          <p class="eyebrow">02 / PROJETOS</p>
+          <h2>O que estou construindo.</h2>
+          <p class="section-subtitle">
+            Projetos desenvolvidos para praticar programação, organizar ideias e
+            aprender construindo.
+          </p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card featured">
+            <div class="project-visual voting">
+              <div class="visual-label">01 — WEB APP</div>
+              <div class="ballot">
+                <div class="ballot-head"></div>
+                <div class="ballot-screen">VOTE<br /><b>••••</b></div>
+                <div class="ballot-slot"></div>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span>APLICAÇÃO WEB</span><span>PHP · MYSQL</span>
+              </div>
+              <h3>Urna Eletrônica Web</h3>
+              <p>
+                Simulação de votação com cadastro e consulta de candidatos,
+                registro de votos e validações. Projeto para praticar CRUD,
+                banco de dados e comunicação entre frontend e backend.
+              </p>
+              <div class="tags">
+                <span>PHP</span><span>PDO</span><span>MySQL</span
+                ><span>JavaScript</span><span>API REST</span>
+              </div>
+              <a
+                class="project-link"
+                href="https://github.com/Gaspri/urna-eletronica-web"
+                target="_blank"
+                rel="noreferrer"
+                >Ver repositório <b>↗</b></a
+              >
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-visual route">
+              <div class="visual-label">02 — ALGORITMO</div>
+              <div class="map-grid">
+                <div class="route-line"></div>
+                <span class="pin pin-one">A</span
+                ><span class="pin pin-two">B</span
+                ><span class="pin pin-three">C</span>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span>LÓGICA E MAPAS</span><span>PROJETO ACADÊMICO</span>
+              </div>
+              <h3>Roteador de Entregas</h3>
+              <p>
+                Projeto voltado à organização de entregas e visualização de
+                rotas em um mapa. Desenvolvido como exercício de lógica de
+                programação e resolução de problemas.
+              </p>
+              <div class="tags">
+                <span>JavaScript</span><span>Mapas</span><span>Lógica</span>
+              </div>
+              <a
+                class="project-link"
+                href="https://github.com/Gaspri/Roteador-de-Entregas"
+                target="_blank"
+                rel="noreferrer"
+                >Ver repositório <b>↗</b></a
+              >
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-visual deals">
+              <div class="visual-label">03 — AUTOMAÇÃO</div>
+              <div class="deal-window">
+                <span>OFERTA ENCONTRADA</span><strong>R$ 129,90</strong
+                ><small>Produto em promoção</small>
+                <div class="deal-bars"><i></i><i></i><i></i></div>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span>BOT DE OFERTAS</span><span>AUTOMAÇÃO</span>
+              </div>
+              <h3>Caçador de Ofertas</h3>
+              <p>
+                Chatbot que divulga ofertas e oportunidades de compra. Um
+                projeto prático para explorar automação e entrega de informações
+                por meio de mensagens.
+              </p>
+              <div class="tags">
+                <span>Bot</span><span>Automação</span><span>Ofertas</span>
+              </div>
+              <a
+                class="project-link"
+                href="https://github.com/Gaspri/Cacador-De-Ofertas"
+                target="_blank"
+                rel="noreferrer"
+                >Ver no GitHub <b>↗</b></a
+              >
+            </div>
+          </article>
+        </div>
+        <p class="note">
+          Os projetos estão em evolução. Os detalhes técnicos e funcionalidades
+          podem ser atualizados conforme novas etapas forem concluídas.
+        </p>
+      </section>
+
+      <section class="section contact" id="contato">
+        <p class="eyebrow">03 / CONTATO</p>
+        <h2>Vamos conversar?</h2>
+        <p>
+          Estou aberto a oportunidades de estágio, vagas júnior e conexões na
+          área de tecnologia.
+        </p>
+        <div class="contact-links">
+          <a href="https://github.com/Gaspri" target="_blank" rel="noreferrer"
+            >GitHub ↗</a
+          ><a
+            href="https://www.linkedin.com/in/elionaigaspri/"
+            target="_blank"
+            rel="noreferrer"
+            >LinkedIn ↗</a
+          >
+        </div>
+      </section>
+    </main>
+    <footer>
+      <a class="brand" href="#inicio">gaspri<span class="accent">.</span></a
+      ><span>Feito por Elionai Gaspri · 2026</span
+      ><a href="#inicio">Voltar ao topo ↑</a>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
